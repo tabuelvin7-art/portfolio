@@ -1,0 +1,128 @@
+.skills {
+  padding: 100px 2rem;
+  background: #0d1b2a;
+  color: #e6f1ff;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.heading h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  color: #e6f1ff;
+  white-space: nowrap;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #233554;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.category {
+  background: #112240;
+  border: 1px solid #233554;
+  border-radius: 12px;
+  padding: 1.75rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category:hover {
+  border-color: #64ffda;
+  box-shadow: 0 4px 20px rgba(100, 255, 218, 0.1);
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.categoryHeader h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #64ffda;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  margin: 0;
+}
+
+.exploringBadge {
+  font-size: 0.7rem;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  color: #0a192f;
+  background: #64ffda;
+  padding: 0.2rem 0.5rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skillCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  background: #0a192f;
+  border: 1px solid #233554;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  cursor: default;
+  transition: border-color 0.3s ease;
+  min-width: 70px;
+}
+
+.skillCard:hover {
+  border-color: #64ffda;
+}
+
+.skillIcon {
+  font-size: 1.6rem;
+  color: #64ffda;
+  display: flex;
+  align-items: center;
+}
+
+.skillName {
+  font-size: 0.75rem;
+  color: #8892b0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 80px 1.5rem;
+  }
+
+  .categoriesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills {
+    padding: 60px 1rem;
+  }
+}
