@@ -33,6 +33,7 @@ const Header = () => {
         <nav className={`${styles.nav} ${isOpen ? styles.active : ''}`}>
           <Link to="/" onClick={() => setIsOpen(false)}>Home</Link>
           <a href="#about" onClick={() => setIsOpen(false)}>About</a>
+          <a href="#education" onClick={() => setIsOpen(false)}>Education</a>
           <a href="#skills" onClick={() => setIsOpen(false)}>Skills</a>
           <a href="#projects" onClick={() => setIsOpen(false)}>Projects</a>
           <a href="#contact" onClick={() => setIsOpen(false)}>Contact</a>

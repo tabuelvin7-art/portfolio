@@ -1,0 +1,159 @@
+.education {
+  padding: 100px 2rem;
+  background: #0a192f;
+  color: #e6f1ff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.heading h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  color: #e6f1ff;
+  white-space: nowrap;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #233554;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #64ffda, transparent);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 2.5rem;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -2.45rem;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #64ffda;
+  box-shadow: 0 0 10px rgba(100, 255, 218, 0.5);
+}
+
+.timelineContent {
+  background: #112240;
+  border: 1px solid #233554;
+  border-radius: 10px;
+  padding: 1.75rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timelineContent:hover {
+  border-color: #64ffda;
+  box-shadow: 0 4px 20px rgba(100, 255, 218, 0.1);
+}
+
+.timelineHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+
+.degree {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e6f1ff;
+  margin: 0;
+}
+
+.period {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-size: 0.85rem;
+  color: #64ffda;
+  white-space: nowrap;
+}
+
+.institution {
+  font-size: 0.95rem;
+  color: #64ffda;
+  font-weight: 500;
+  margin: 0 0 1rem;
+}
+
+.description {
+  color: #8892b0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.highlights li {
+  color: #8892b0;
+  font-size: 0.9rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.highlights li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: #64ffda;
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 80px 1.5rem;
+  }
+
+  .timelineHeader {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .timeline {
+    padding-left: 1.5rem;
+  }
+
+  .timelineDot {
+    left: -1.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .education {
+    padding: 60px 1rem;
+  }
+}
