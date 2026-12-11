@@ -39,7 +39,7 @@ const Hero = () => {
             I build things for the web.
           </motion.h2>
           <motion.p variants={item} className={styles.description}>
-            I'm a Computer Science student with expertise in modern web technologies.
+            I'm a Computer Science graduate with expertise in modern web technologies.
             I specialize in building exceptional digital experiences with a focus on
             responsive design and clean, efficient code.
           </motion.p>

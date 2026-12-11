@@ -51,18 +51,18 @@ const About = () => {
           <div className={styles.aboutGrid}>
             <motion.div variants={item} className={styles.aboutText}>
               <p>
-                Hello! I'm Elvin, a passionate Computer Science student with a strong foundation in web development.
+                Hello! I'm Elvin, a Computer Science graduate with a strong foundation in web development.
                 My journey in programming started when I built my first website, and since then, I've been fascinated by
                 the endless possibilities of creating things that live on the internet.
               </p>
               <p>
-                I have hands-on experience in building responsive and user-friendly web applications using modern
-                technologies. My projects include a YouTube clone and an e-commerce platform, which have helped me
-                develop a strong understanding of frontend development and user experience.
+                I have hands-on experience building responsive and user-friendly web applications using modern
+                technologies. My projects span full-stack systems — from health and logistics platforms to
+                e-commerce and booking systems — giving me a solid grasp of both frontend and backend development.
               </p>
               <p>
-                Currently, I'm focused on expanding my knowledge in React and exploring backend development to become a
-                well-rounded full-stack developer. I'm always looking for new challenges and opportunities to grow.
+                With my degree complete, I'm actively seeking opportunities where I can apply my skills,
+                contribute to real-world products, and continue growing as a full-stack developer.
               </p>
               <p>Here are a few technologies I've been working with recently:</p>
             </motion.div>
