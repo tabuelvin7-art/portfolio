@@ -93,6 +93,9 @@
 
 .ctaContainer {
   margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
 .ctaButton {
@@ -132,6 +135,28 @@
 
 .ctaButton:hover::before {
   left: 0;
+}
+
+.cvButton {
+  color: #64ffda;
+  background: transparent;
+  border: 1px solid #64ffda;
+  border-radius: 8px;
+  padding: 1.25rem 2rem;
+  font-size: 0.9rem;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  display: inline-block;
+}
+
+.cvButton:hover {
+  background: rgba(100, 255, 218, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(100, 255, 218, 0.2);
 }
 
 .socialLinks {

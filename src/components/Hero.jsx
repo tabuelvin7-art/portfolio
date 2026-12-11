@@ -51,6 +51,14 @@ const Hero = () => {
             >
               Get In Touch
             </a>
+            <a
+              href="/Elvin_Tabu_Khisa_CV.pdf"
+              download
+              className={styles.cvButton}
+              aria-label="Download CV"
+            >
+              Download CV
+            </a>
           </motion.div>
         </motion.div>
 
